@@ -47,7 +47,7 @@ Zaoberám sa vývojom rôznych softvérových nástrojov (väčšinou sú to apl
 
 #### 🔳 Počítačové hry
 
-Som začínajúci indie herný vývojár, vo voľnom čase sa venujem tvorbe počítačových hier a práci s 3D grafikou, najmä návrhu a realizácii rôznych vizuálnych scén.
+Som vývojár v Unreal Engine. Vo voľnom čase sa venujem práci s 3D grafikou, tvorbe interaktívnych projektov, návrhu a realizácii rôznych vizuálnych scén. Unreal Engine využívam na vytváranie rozmanitých projektov a to od vizualizácií až po interaktívne prostredia.
 ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-313131?logo=unrealengine&logoColor=white)
 ![Blueprint](https://img.shields.io/badge/Blueprint-313131)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
