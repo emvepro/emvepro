@@ -45,9 +45,9 @@ Web: https://www.dataspark.sk/
 Zaoberám sa vývojom rôznych softvérových nástrojov (väčšinou sú to aplikácie pre mňa, aby som si zjednodušil 😄 život pri rôznych pracovných zadaniach v mojom zamestnaní) v programovacom jazyku ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) a ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white).
 
 
-#### 🔳 Počítačové hry
+#### 🔳 Unreal Engine a interaktívna tvorba
 
-Som vývojár v Unreal Engine. Vo voľnom čase sa venujem práci s 3D grafikou, tvorbe interaktívnych projektov, návrhu a realizácii rôznych vizuálnych scén. Unreal Engine využívam na vytváranie rozmanitých projektov a to od vizualizácií až po interaktívne prostredia.
+Som vývojár v Unreal Engine. Vo voľnom čase sa venujem práci s 3D grafikou, tvorbe interaktívnych projektov, návrhu a realizácii rôznych vizuálnych scén. Unreal Engine využívam na vytváranie rozmanitých projektov a to od herných prototypov až po vizualizácie a interaktívne prostredia.
 ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-313131?logo=unrealengine&logoColor=white)
 ![Blueprint](https://img.shields.io/badge/Blueprint-313131)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
