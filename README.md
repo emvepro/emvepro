@@ -37,7 +37,7 @@ Začiatkom roku 2025 som spustil nový blog, online vzdelávací projekt DATASPA
 ![Data Science](https://img.shields.io/badge/Data_Science-4B8BBE?logo=python&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
-Web: https://www.dataspark.sk/
+Web: https://www.dataspark.sk/ 
 
 
 #### 🔳 Aplikácie, nástroje,..
