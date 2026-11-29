@@ -52,6 +52,7 @@ Som vývojár v Unreal Engine. Vo voľnom čase sa venujem práci s 3D grafikou,
 ![Blueprint](https://img.shields.io/badge/Blueprint-313131)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 
+
 <!--
 ![Unity](https://img.shields.io/badge/Unity-222C37?logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
@@ -76,8 +77,7 @@ Web: https://www.saperp.sk/sapexo/
 
 
 ## A predsa, aby som nezabudol..
-Možno si niekto položí otázku, či plánujem využívať GitHub aj na jeho hlavnú funkciu a to zverejňovanie zdrojových kódov. Odpoveď zatiaľ znie nie, no do budúcna to určite plánujem. Keď budem mať viac času venovať sa obsahu profilu, rád pridám niekoľko zaujímavých projektov spolu s ich popisom.
-
+Možno si niekto položí otázku, či plánujem využívať GitHub aj na jeho primárny účel, ktorým je zdieľanie a publikovanie zdrojových kódov. V súčasnosti to ešte nie je mojím zámerom, do budúcnosti však túto možnosť určite zvažujem. Keď budem mať viac času venovať sa obsahu profilu, rád pridám niekoľko zaujímavých projektov, ktoré budú doplnené o relevantnú dokumentáciu a stručný opis ich funkcionality.
 
 <!--  Kolko ludi si poyrelo moj profil..
 > "Verím, že učenie je kľúčom k odomknutiu osobného a profesionálneho rastu."
